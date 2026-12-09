@@ -1,0 +1,28 @@
+--- a/drivers/net/usb/rndis_host.c	2025-05-02 21:22:54.045598984 +0200
++++ b/drivers/net/usb/rndis_host.c	2025-05-03 03:14:21.074764454 +0200
+@@ -630,16 +630,6 @@
+ 	.tx_fixup =	rndis_tx_fixup,
+ };
+ 
+-static const struct driver_info	wwan_rndis_info = {
+-	.description =	"Mobile Broadband RNDIS device",
+-	.flags =	FLAG_WWAN | FLAG_POINTTOPOINT | FLAG_FRAMING_RN | FLAG_NO_SETINT,
+-	.bind =		rndis_bind,
+-	.unbind =	rndis_unbind,
+-	.status =	rndis_status,
+-	.rx_fixup =	rndis_rx_fixup,
+-	.tx_fixup =	rndis_tx_fixup,
+-};
+-
+ /*-------------------------------------------------------------------------*/
+ 
+ static const struct usb_device_id	products [] = {
+@@ -670,7 +670,7 @@
+ 	 * Telit FN990A (RNDIS)
+ 	 */
+ 	USB_INTERFACE_INFO(USB_CLASS_MISC, 4, 1),
+-	.driver_info = (unsigned long)&wwan_rndis_info,
++	.driver_info = (unsigned long) &rndis_info,
+ },
+ 	{ },		// END
+ };

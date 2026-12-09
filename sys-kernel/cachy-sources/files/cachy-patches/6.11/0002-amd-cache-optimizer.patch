@@ -1,9 +1,9 @@
-From bd40ee69b53e1cb291f96d3ad1120698aea8e96b Mon Sep 17 00:00:00 2001
-From: Eric Naim <dnaim@cachyos.org>
-Date: Tue, 22 Oct 2024 22:51:22 +0800
+From 98cdd185fb417efe7cef1cbdc3d862af9556d9da Mon Sep 17 00:00:00 2001
+From: Peter Jung <admin@ptr1337.dev>
+Date: Sun, 17 Nov 2024 15:21:16 +0100
 Subject: [PATCH 02/13] amd-cache-optimizer
 
-Signed-off-by: Eric Naim <dnaim@cachyos.org>
+Signed-off-by: Peter Jung <admin@ptr1337.dev>
 ---
  .../sysfs-bus-platform-drivers-amd_x3d_vcache |  14 ++
  MAINTAINERS                                   |   8 +
@@ -289,5 +289,5 @@ index 000000000000..679613d02b9a
 +MODULE_DESCRIPTION("AMD 3D V-Cache Performance Optimizer Driver");
 +MODULE_LICENSE("GPL");
 -- 
-2.47.0.rc0
+2.47.0
 

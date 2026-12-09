@@ -1,0 +1,3 @@
+advisors:
+  - name: default
+    model: antigravity-cli/gemini-4-neon

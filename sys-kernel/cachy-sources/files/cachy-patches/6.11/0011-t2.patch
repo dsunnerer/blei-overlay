@@ -1,9 +1,9 @@
-From 38ca6249d4a3205988323759c2e0986d93e737aa Mon Sep 17 00:00:00 2001
-From: Eric Naim <dnaim@cachyos.org>
-Date: Tue, 22 Oct 2024 22:53:29 +0800
+From cb3933e3e5b2192aec080d4cbf55c98516ede496 Mon Sep 17 00:00:00 2001
+From: Peter Jung <admin@ptr1337.dev>
+Date: Sun, 17 Nov 2024 15:25:19 +0100
 Subject: [PATCH 11/13] t2
 
-Signed-off-by: Eric Naim <dnaim@cachyos.org>
+Signed-off-by: Peter Jung <admin@ptr1337.dev>
 ---
  .../ABI/testing/sysfs-driver-hid-appletb-kbd  |   13 +
  Documentation/core-api/printk-formats.rst     |   32 +
@@ -1942,7 +1942,7 @@ index 000000000000..c26b7a19a5e4
 +MODULE_DESCRIPTION("MacBookPro Touch Bar Keyboard Mode Driver");
 +MODULE_LICENSE("GPL");
 diff --git a/drivers/hid/hid-core.c b/drivers/hid/hid-core.c
-index 988d0acbdf04..caeba5487b69 100644
+index 3fcf098f4f56..a7ff0840afb5 100644
 --- a/drivers/hid/hid-core.c
 +++ b/drivers/hid/hid-core.c
 @@ -1912,6 +1912,31 @@ int hid_set_field(struct hid_field *field, unsigned offset, __s32 value)
@@ -2023,7 +2023,7 @@ index 6e4ebc349e45..4e79fafeeafa 100644
  }
  
 diff --git a/drivers/hid/hid-multitouch.c b/drivers/hid/hid-multitouch.c
-index 847462650549..6c4cb3883955 100644
+index 24da73964763..4a393db88992 100644
 --- a/drivers/hid/hid-multitouch.c
 +++ b/drivers/hid/hid-multitouch.c
 @@ -72,6 +72,7 @@ MODULE_LICENSE("GPL");
@@ -2184,7 +2184,7 @@ index 847462650549..6c4cb3883955 100644
  	if (mtclass->quirks & MT_QUIRK_FIX_CONST_CONTACT_ID)
  		mt_fix_const_fields(hdev, HID_DG_CONTACTID);
  
-@@ -2277,6 +2304,11 @@ static const struct hid_device_id mt_devices[] = {
+@@ -2290,6 +2317,11 @@ static const struct hid_device_id mt_devices[] = {
  		MT_USB_DEVICE(USB_VENDOR_ID_XIROKU,
  			USB_DEVICE_ID_XIROKU_CSR2) },
  
@@ -10411,5 +10411,5 @@ index 4427572b2477..b60c99d61882 100755
  						last;
  					}
 -- 
-2.47.0.rc0
+2.47.0
 

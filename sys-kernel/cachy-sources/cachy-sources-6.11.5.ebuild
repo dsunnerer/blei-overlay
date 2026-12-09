@@ -23,7 +23,7 @@ src_unpack() {
 	kernel-2_src_unpack
 
 	CACHY_PATCHES="${FILESDIR}/cachy-patches/6.11/all/0001-cachyos-base-all.patch
-			${FILESDIR}/cachy-patches/6.11/sched/0001-bore-cachy.patch"
+			${FILESDIR}/cachy-patches/6.11/sched-dev/0001-bore-cachy.patch"
 
 
 	for patch in ${CACHY_PATCHES[@]}; do

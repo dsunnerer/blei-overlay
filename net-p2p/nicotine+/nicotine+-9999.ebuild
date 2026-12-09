@@ -1,9 +1,10 @@
 # Copyright 1999-2021 Gentoo Authors
 # Distributed under the terms of the GNU General Public License v2
 
-EAPI=7
+EAPI=8
 
-PYTHON_COMPAT=(python3_{10,11,12})
+PYTHON_COMPAT=(python3_{12,13})
+DISTUTILS_USE_PEP517="standalone"
 
 EGIT_REPO_URI="https://github.com/nicotine-plus/nicotine-plus.git"
 

@@ -1,0 +1,18 @@
+--- a/drivers/gpu/drm/amd/amdgpu/Makefile	2025-10-20 00:58:37.401250860 +0200
++++ b/drivers/gpu/drm/amd/amdgpu/Makefile	2025-10-20 00:59:41.834364278 +0200
+@@ -39,6 +39,8 @@
+ 	-I$(FULL_AMD_DISPLAY_PATH)/amdgpu_dm \
+ 	-I$(FULL_AMD_PATH)/amdkfd
+ 
++ccflags-remove-y += -ffast-math
++
+ # Locally disable W=1 warnings enabled in drm subsystem Makefile
+ subdir-ccflags-y += -Wno-override-init
+ subdir-ccflags-$(CONFIG_DRM_AMDGPU_WERROR) += -Werror
+--- a/drivers/hwmon/Makefile	2025-10-20 01:32:57.612602767 +0200
++++ b/drivers/hwmon/Makefile	2025-10-20 01:33:28.885696855 +0200
+@@ -247,3 +247,4 @@
+ obj-$(CONFIG_PMBUS)		+= pmbus/
+ 
+ ccflags-$(CONFIG_HWMON_DEBUG_CHIP) := -DDEBUG
++ccflags-remove-y += -ffast-math

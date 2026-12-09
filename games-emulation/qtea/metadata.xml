@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM 'https://www.gentoo.org/dtd/metadata.dtd'>
+<pkgmetadata>
+	<longdescription>
+		The Quality Tea Frontend is a Jolly Good API frontend using Qt6
+		for a classic WIMP style emulation experience. It links an emulator
+		core statically, so each enabled core is installed as its own
+		standalone emulator executable named after the core.
+	</longdescription>
+	<use>
+		<flag name="bsnes">Build a standalone bsnes (Super Nintendo) emulator</flag>
+		<flag name="cega">Build a standalone Cega (Sega SG-1000/Master System/Game Gear/Mega Drive) emulator</flag>
+		<flag name="cen64">Build a standalone CEN64 (Nintendo 64) emulator</flag>
+		<flag name="gambatte">Build a standalone Gambatte (Game Boy/Game Boy Color) emulator</flag>
+		<flag name="geolith">Build a standalone Geolith (Neo Geo AES/MVS) emulator</flag>
+		<flag name="jollycv">Build a standalone JollyCV (ColecoVision) emulator</flag>
+		<flag name="mednafen">Build a standalone Mednafen emulator; blocks <pkg>games-emulation/mednafen</pkg></flag>
+		<flag name="melonds">Build a standalone melonDS (Nintendo DS) emulator</flag>
+		<flag name="mgba">Build a standalone mGBA (Game Boy Advance) emulator; blocks <pkg>games-emulation/mgba</pkg></flag>
+		<flag name="nestopia">Build a standalone Nestopia (NES/Famicom) emulator; blocks <pkg>games-emulation/nestopia</pkg></flag>
+		<flag name="prosystem">Build a standalone ProSystem (Atari 7800) emulator</flag>
+		<flag name="sameboy">Build a standalone SameBoy (Game Boy/Game Boy Color) emulator</flag>
+		<flag name="vecx">Build a standalone vecx (Vectrex) emulator</flag>
+	</use>
+	<upstream>
+		<bugs-to>https://gitlab.com/jgemu/qtea/-/work_items</bugs-to>
+		<remote-id type="gitlab">jgemu/qtea</remote-id>
+	</upstream>
+</pkgmetadata>

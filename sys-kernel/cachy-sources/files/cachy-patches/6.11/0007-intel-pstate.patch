@@ -1,9 +1,9 @@
-From 13dcfcc62c4c4467d7f8c9d1436097cdd70c0cec Mon Sep 17 00:00:00 2001
-From: Eric Naim <dnaim@cachyos.org>
-Date: Tue, 22 Oct 2024 22:52:43 +0800
+From f053ac26181cc3093028a58c9e157db61948afd8 Mon Sep 17 00:00:00 2001
+From: Peter Jung <admin@ptr1337.dev>
+Date: Sun, 17 Nov 2024 15:23:12 +0100
 Subject: [PATCH 07/13] intel-pstate
 
-Signed-off-by: Eric Naim <dnaim@cachyos.org>
+Signed-off-by: Peter Jung <admin@ptr1337.dev>
 ---
  arch/x86/include/asm/topology.h  |  13 ++
  arch/x86/kernel/cpu/aperfmperf.c |  89 +++++++++++-
@@ -11,7 +11,7 @@ Signed-off-by: Eric Naim <dnaim@cachyos.org>
  3 files changed, 328 insertions(+), 6 deletions(-)
 
 diff --git a/arch/x86/include/asm/topology.h b/arch/x86/include/asm/topology.h
-index 94d9832a5bc8..9f9376db64e3 100644
+index ea0b3fa8914e..7f6c39b3be7b 100644
 --- a/arch/x86/include/asm/topology.h
 +++ b/arch/x86/include/asm/topology.h
 @@ -291,9 +291,22 @@ static inline long arch_scale_freq_capacity(int cpu)
@@ -480,5 +480,5 @@ index 348a330678bd..c11be253bfa3 100644
  }
  
 -- 
-2.47.0.rc0
+2.47.0
 

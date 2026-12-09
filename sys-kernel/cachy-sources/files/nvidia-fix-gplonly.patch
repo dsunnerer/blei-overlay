@@ -1,0 +1,11 @@
+--- a/mm/memory.c	2025-05-26 01:09:23.000000000 +0200
++++ b/mm/memory.c	2025-05-26 21:41:26.097707773 +0200
+@@ -6511,7 +6511,7 @@
+ 		WARN_ON_ONCE(detached); /* vma should remain attached */
+ 	}
+ }
+-EXPORT_SYMBOL_GPL(__vma_start_write);
++EXPORT_SYMBOL(__vma_start_write);
+ 
+ void vma_mark_detached(struct vm_area_struct *vma)
+ {

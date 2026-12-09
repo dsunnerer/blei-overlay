@@ -1,0 +1,12 @@
+--- a/src/duckstation-qt/autoupdaterdialog.cpp	2026-12-07 02:29:15.641790831 +0100
++++ b/src/duckstation-qt/autoupdaterdialog.cpp	2026-12-07 02:29:20.846250547 +0100
+@@ -160,9 +160,6 @@
+ #if !__has_include("scmversion/tag.h") || !UPDATER_RELEASE_IS_OFFICIAL
+   constexpr const char* CONFIG_KEY = "UnofficialBuildWarningConfirmed";
+   if (
+-#if !defined(_WIN32) && !defined(__APPLE__)
+-    EmuFolders::AppRoot.starts_with("/home") && // Devbuilds should be in home directory.
+-#endif
+     Core::GetBaseBoolSettingValue(Settings::UI_SECTION_NAME, CONFIG_KEY, false))
+   {
+     return;
