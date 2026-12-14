@@ -1,0 +1,17 @@
+BDEPEND=dev-util/patchelf kde-frameworks/extra-cmake-modules virtual/pkgconfig clang? ( llvm-core/clang:* llvm-core/lld:* ) app-alternatives/ninja >=dev-build/cmake-3.28.5
+DEFINED_PHASES=compile configure install postinst postrm preinst prepare test unpack
+DEPEND=dev-libs/wayland media-libs/fontconfig media-libs/libglvnd[X] net-misc/curl sys-apps/dbus virtual/libudev:= x11-libs/libX11 x11-libs/libXext x11-libs/libXrandr x11-libs/libXScrnSaver x11-libs/libxcb[xkb] x11-libs/libxkbcommon[X] x11-libs/xcb-util-cursor x11-libs/xcb-util-image x11-libs/xcb-util-keysyms x11-libs/xcb-util-renderutil x11-libs/xcb-util-wm alsa? ( media-libs/alsa-lib ) jack? ( virtual/jack ) pulseaudio? ( media-libs/libpulse ) sndio? ( media-sound/sndio:= ) vulkan? ( media-libs/vulkan-loader ) x11-base/xorg-proto
+DESCRIPTION=Fast Sony PlayStation (PSX) emulator
+EAPI=8
+HOMEPAGE=https://www.duckstation.org/ https://github.com/stenzek/duckstation
+IDEPEND=dev-util/desktop-file-utils x11-misc/shared-mime-info
+INHERIT=cmake desktop flag-o-matic toolchain-funcs xdg
+IUSE=alsa +clang cpu_flags_x86_sse4_1 jack +opengl pulseaudio sndio test +vulkan
+KEYWORDS=~amd64
+LICENSE=CC-BY-NC-ND-4.0
+RDEPEND=dev-libs/wayland media-libs/fontconfig media-libs/libglvnd[X] net-misc/curl sys-apps/dbus virtual/libudev:= x11-libs/libX11 x11-libs/libXext x11-libs/libXrandr x11-libs/libXScrnSaver x11-libs/libxcb[xkb] x11-libs/libxkbcommon[X] x11-libs/xcb-util-cursor x11-libs/xcb-util-image x11-libs/xcb-util-keysyms x11-libs/xcb-util-renderutil x11-libs/xcb-util-wm alsa? ( media-libs/alsa-lib ) jack? ( virtual/jack ) pulseaudio? ( media-libs/libpulse ) sndio? ( media-sound/sndio:= ) vulkan? ( media-libs/vulkan-loader )
+RESTRICT=bindist !test? ( test )
+SLOT=0
+SRC_URI=https://github.com/stenzek/duckstation/archive/refs/tags/v0.1-12870.tar.gz -> duckstation-0.1_p12870.tar.gz amd64? ( https://github.com/duckstation/dependencies/releases/download/release-20261125/deps-linux-x64.tar.xz -> duckstation-deps-release-20261125-linux-x64.tar.xz )
+_eclasses_=toolchain-funcs	58a918e3a42d0156f010dcfd43725be5	flag-o-matic	fd3558f73f6503093adee69adf41020d	multiprocessing	45d0620f25c2f063ad6276ecd9ed9399	ninja-utils	d063ea1900a793f93eb095010d6d9156	xdg-utils	42869b3c8d86a70ef3cf75165a395e09	cmake	3530055400d05e64deaba3042af30af6	desktop	e447b5f77146d69797e9f03ff177f3f1	xdg	3ef49a87c52c8b77c476351195dfe575
+_md5_=cd13d64995ce7ef712ebce4af3952f8d

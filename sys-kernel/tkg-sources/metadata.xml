@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+  <upstream>
+    <remote-id type="github">Frogging-Family/linux-tkg</remote-id>
+    <remote-id type="cpe">cpe:/o:linux:linux_kernel</remote-id>
+  </upstream>
+  <use>
+    <flag name="acs-override">Add the pcie_acs_override= boot option to split IOMMU groups for PCI passthrough</flag>
+    <flag name="bmq">Use the Project C BMQ (BitMap Queue) CPU scheduler instead of EEVDF; select with CONFIG_SCHED_BMQ</flag>
+    <flag name="bore">Use the BORE (Burst-Oriented Response Enhancer) scheduler instead of TKG's EEVDF tweaks</flag>
+    <flag name="clear">Apply the Clear Linux patches</flag>
+    <flag name="misc">Apply TKG misc additions (temporary fixes pending upstream, amdgpu/HID tweaks)</flag>
+    <flag name="o3">Add CONFIG_CC_OPTIMIZE_FOR_PERFORMANCE_O3 to build the kernel with -O3</flag>
+    <flag name="openrgb">Add the Nuvoton NCT6775 SMBus driver used by OpenRGB</flag>
+    <flag name="pds">Use the Project C PDS (Priority and Deadline based Skip list) CPU scheduler instead of EEVDF; select with CONFIG_SCHED_PDS</flag>
+    <flag name="polly">Add CONFIG_POLLY_CLANG for LLVM Polly loop optimizations (clang builds only)</flag>
+  </use>
+</pkgmetadata>
